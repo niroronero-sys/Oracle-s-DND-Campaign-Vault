@@ -2,8 +2,8 @@ Dragonewt,  Paladin,  Chaotic Good
 
 
 Con | 15
-Dex | 9
-Str | 20
+Dex | 15
+Str | 20+5[LIMIT BREAK]
 Int | 15
 Wis | 14
 Wlp | 20
@@ -11,14 +11,14 @@ Cha | 12
 
 
 |==Equipment==
-Medium Armor
+Blacksteel armor, full set.
 Morningstar
 Dragonscale shield | lower
 BlackSteel Zweihander.
 
 
 |==Inventory==
-Coins x228
+Coins x18
 Shillings x78
 Quarter of a Shilling 
 Eve of Knights Participant confirmation bracelet.

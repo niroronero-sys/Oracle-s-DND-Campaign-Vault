@@ -25,7 +25,7 @@ PeriHare walks near Gardahn
 "Aha... yeah... What for?"
 
 Gardahn
-"Where do you sign up for the fucking eve of knights bruh?"
+"Where do you sign up for the fucking eve of knights?"
 
 PeriHare thinks for a moment and smiles.
 "Ride the train towards district 1. You'll see a large stadium, its pretty obvious."

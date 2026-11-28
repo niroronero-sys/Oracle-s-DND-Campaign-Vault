@@ -5,7 +5,7 @@ Wizard, Human, 24, Chaotic Neutral
 
 Con | 8
 Dex | 12
-Str | 8
+Str | 12
 Int | 12
 Wis | 18
 Wlp | 10
@@ -20,7 +20,7 @@ Giant Wizard Hat
 
 
 |==Inventory==
-Coin x55
+Coin x65
 Shilling x109
 Eve of Knights Spectator pass Bracelet
 Night of Knights Spectator pass Bracelet
