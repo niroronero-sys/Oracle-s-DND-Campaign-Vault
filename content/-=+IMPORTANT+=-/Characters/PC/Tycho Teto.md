@@ -36,11 +36,6 @@ Drunk Shooter | PASSIVE
 Quickdraw
 
 
-
-
-
-
-
 |==Description==
 
 Sharp-eyed gunslinger with tousled crimson hair, His coat is tailored clean, and meticulously kept, every buckle and strap serving a purpose. matched with the twin pistols at his hips. Clad in dark, militaristic leathers marked with symbols of the strict code he follows, he upholds his own rigid sense of order. No matter who fell beneath it.

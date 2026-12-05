@@ -1,17 +1,12 @@
 {
 	"nodes":[
-		{"id":"e2b1d2bac4505d56","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/NM.md","x":-138,"y":-27,"width":402,"height":400},
-		{"id":"e41c11bfd2041c93","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Dodrick.md","x":-136,"y":-460,"width":400,"height":409,"color":"#165bfe"},
+		{"id":"e2b1d2bac4505d56","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Nyx.md","x":-138,"y":-27,"width":402,"height":400,"color":"#ffffff"},
 		{"id":"415b624a7f569f1d","type":"file","file":"Zimages/Gardahn.png","x":-489,"y":-1056,"width":302,"height":537},
 		{"id":"171e7de8bcccbda8","type":"file","file":"Zimages/r3.png","x":-476,"y":437,"width":276,"height":400},
 		{"id":"acd79f75497560bc","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Belinor Beausoleil.md","x":-538,"y":-27,"width":400,"height":400,"color":"#000b5c"},
 		{"id":"dc4a8cc8e1ee0959","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Gardahn Nokron.md","x":-538,"y":-460,"width":402,"height":416,"color":"1"},
 		{"id":"6c46dc0f94fb1995","type":"file","file":"Zimages/Dodrick Solo.png","x":-136,"y":-910,"width":400,"height":378},
-		{"id":"0c3895706375fbc9","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Ali Sona.md","x":2518,"y":-231,"width":400,"height":409,"color":"#9900ff"},
-		{"id":"345bc2ebb2b509a3","type":"file","file":"Zimages/Pasted image 20261002205136.png","x":2567,"y":-703,"width":301,"height":400},
-		{"id":"728cd7ce5a1f00a3","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Lain Krosswood Stanwyck.md","x":264,"y":-453,"width":400,"height":409,"color":"#290000"},
-		{"id":"62665320b3559772","type":"file","file":"Zimages/Pasted image 20261002203823.png","x":264,"y":-903,"width":400,"height":391},
-		{"id":"0863e7d6ef101460","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Sigillum Stanwyck.md","x":264,"y":-20,"width":400,"height":400,"color":"5"},
+		{"id":"728cd7ce5a1f00a3","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Lain Krosswood Stanwyck.md","x":264,"y":-460,"width":400,"height":416,"color":"#290000"},
 		{"id":"ba0d28cbace35e85","type":"text","text":"|+ Session Recap\n\n+ The party went ahead with the plan but encountered a paladin with a grudge against Dodrick, after the fight they had completed the mission to kill two Aristocrats from Areti who were in Soleil for a diplomatic visit\n+ The party and Clown got separated in the chaos\n+ Tycho Teto sensed something flaring in his head telling him to go somewhere\n+ He lead them to a research facility within a mountain and encountered an evil ai who took over Teto's mind\n+ With the help of Ivory, the AI's control over Tycho was dispelled.","x":-1410,"y":-4666,"width":872,"height":847,"color":"6"},
 		{"id":"d27fe58a282f377d","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records6+-+.md","x":-1410,"y":-3822,"width":872,"height":847,"color":"6"},
 		{"id":"e6230aaca0f4566f","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records7+-+.md","x":-1410,"y":-2975,"width":872,"height":850,"color":"6"},
@@ -22,13 +17,26 @@
 		{"id":"d3456b9193ae4652","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records3+-+.md","x":-1410,"y":-7175,"width":872,"height":837,"color":"6"},
 		{"id":"222dee4a05cfb2ec","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records4+-+.md","x":-1410,"y":-6338,"width":872,"height":828,"color":"6"},
 		{"id":"c33322c2d666f139","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records5+-+.md","x":-1410,"y":-5508,"width":872,"height":837,"color":"6"},
-		{"id":"92f1405eb479019d","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records10+-+.md","x":-1410,"y":-460,"width":872,"height":833,"color":"6"}
+		{"id":"92f1405eb479019d","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records10+-+.md","x":-1410,"y":-460,"width":872,"height":833,"color":"6"},
+		{"id":"eed6dbf9a05d5f59","type":"file","file":"Zimages/Pasted image 20261205102653.png","x":-88,"y":437,"width":302,"height":400},
+		{"id":"0863e7d6ef101460","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Sigillum Stanwyck.md","x":264,"y":-27,"width":400,"height":400,"color":"5"},
+		{"id":"e41c11bfd2041c93","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Dodrick.md","x":-136,"y":-460,"width":398,"height":417,"color":"#165bfe"},
+		{"id":"380877c3c912fc44","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Pitergo Penitence Cogito.md","x":664,"y":-460,"width":410,"height":416,"color":"#000000"},
+		{"id":"62665320b3559772","type":"file","file":"Zimages/Pasted image 20261002203823.png","x":264,"y":-910,"width":394,"height":385},
+		{"id":"969b02402080a561","type":"file","file":"Zimages/Pasted image 20261205104004.png","x":664,"y":-910,"width":391,"height":391},
+		{"id":"062591c1eaa0acb2","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Sumer Mateli Cogito.md","x":1074,"y":-460,"width":400,"height":416,"color":"#000000"},
+		{"id":"177ebcaf1f1cd875","type":"file","file":"Zimages/Pasted image 20261205104004.png","x":1074,"y":-910,"width":391,"height":391},
+		{"id":"345bc2ebb2b509a3","type":"file","file":"Zimages/Pasted image 20261002205136.png","x":1523,"y":-932,"width":301,"height":400},
+		{"id":"0c3895706375fbc9","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Ali Sona.md","x":1474,"y":-460,"width":400,"height":416,"color":"#9900ff"}
 	],
 	"edges":[
 		{"id":"2dcea20d9e1ecd84","fromNode":"415b624a7f569f1d","fromSide":"bottom","toNode":"dc4a8cc8e1ee0959","toSide":"top"},
 		{"id":"217a3ead908997cf","fromNode":"62665320b3559772","fromSide":"bottom","toNode":"728cd7ce5a1f00a3","toSide":"top"},
 		{"id":"3d8c16b12a25536e","fromNode":"171e7de8bcccbda8","fromSide":"top","toNode":"acd79f75497560bc","toSide":"bottom"},
 		{"id":"c132edf8a835bfca","fromNode":"345bc2ebb2b509a3","fromSide":"bottom","toNode":"0c3895706375fbc9","toSide":"top"},
-		{"id":"af2c7379ece04987","fromNode":"6c46dc0f94fb1995","fromSide":"bottom","toNode":"e41c11bfd2041c93","toSide":"top"}
+		{"id":"af2c7379ece04987","fromNode":"6c46dc0f94fb1995","fromSide":"bottom","toNode":"e41c11bfd2041c93","toSide":"top"},
+		{"id":"3e9b46b5796e4f3c","fromNode":"eed6dbf9a05d5f59","fromSide":"top","toNode":"e2b1d2bac4505d56","toSide":"bottom"},
+		{"id":"3650e4303a0a2f16","fromNode":"969b02402080a561","fromSide":"bottom","toNode":"380877c3c912fc44","toSide":"top"},
+		{"id":"c1b61a8530626d1b","fromNode":"177ebcaf1f1cd875","fromSide":"bottom","toNode":"062591c1eaa0acb2","toSide":"top"}
 	]
 }
