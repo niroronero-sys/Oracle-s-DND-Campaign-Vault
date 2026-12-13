@@ -14,7 +14,8 @@ Steel gauntlets
 
 
 ==|Inventory==
-Coin x50
+Coin x49
+Shillings x80
 Small oil painting
 
 ==|Skills==

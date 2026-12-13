@@ -1,5 +1,6 @@
 Offensive-support, Bio-enhanced Human, 23, Lawful Good.
 
+*Ctenophoria's Blessing.*
 
 Con | 10
 Dex | 14

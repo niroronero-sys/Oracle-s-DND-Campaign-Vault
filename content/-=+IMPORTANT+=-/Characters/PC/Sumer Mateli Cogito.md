@@ -1,4 +1,4 @@
-Detective, Fae-human, 228, Lawful Neutral
+Detective, Fae-human, 228, Bruford Neutral
 
 
 Con | 12
@@ -12,9 +12,13 @@ Fae | 17
 
 
 ==|Equipment==
+Carbon-Bonesteel .338 Lapua Magnum
 
 
 ==|Inventory==
+Coins 103x
+Shillings 58x
+Heavy Ammunitions box
 
 
 ==|Skills==
@@ -34,3 +38,5 @@ Born and raised in Providence, Sumer, alongside her twin brother: Pitergo Penite
 PARENTS wise their pops is still alive and adventuring because they're... adventurers. Stayed to raise them in Providence for around 80 years (48 with their mom still alive 2 without) though so they're not deadbeat.  
 Seasoned by the quests, they've grown much in the 100 years they've been detectives
 Sumer is usually in-charge of the paperwork, recon and long-ranged combat.
+
+Currently taking a case from the royal family of Providence who hired them due to them, Not being military, so that the royal family does not gain negative stigma among other nations. Investigating the disappearance of Victoria after her disappearance from NMA, and disappearance from the party publicly, The twins look for the dragonborn as they were the easiest person to track down, to the eve of knights
