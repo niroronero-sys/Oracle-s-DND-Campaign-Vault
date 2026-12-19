@@ -1,7 +1,7 @@
 
 "We kill to make what is made to kill."
 
-The Diver's Association used to be a normal city back in year 1000, until a mysterious man appeared and found out the energy potential of the creatures within the deep trench. He alone commanded and developed the Diver's Association from a normal city into a powerhouse within 20 years. Now 1020, despite being more advanced, it still lacks the post-scarcity that its known for these days- that is, until 3 mysterious people appeared and started further developing the technology within the span of 10 years, developing and maintaining everything that a paradise needs. 
+The Diver's Association used to be a normal city back in year 1000, until a mysterious man appeared and found out the energy potential of the creatures within the deep trench. He alone commanded and developed the Diver's Association from a normal city into a powerhouse within 20 years. 1020, despite being more advanced, it still lacks the post-scarcity that its known for these days- that is, until 3 mysterious people appeared and started further developing the technology within the span of 10 years, developing and maintaining everything that a paradise needs. 
 
 The Diver's Association is an extremely technologically corporation., their only goal being to contain the threats within the [[Deep Trench]]. 
 

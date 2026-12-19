@@ -16,7 +16,7 @@ Carbon-Bonesteel .338 Lapua Magnum
 
 
 ==|Inventory==
-Coins 103x
+Coins 80x
 Shillings 58x
 Heavy Ammunitions box
 
@@ -29,6 +29,7 @@ Nature Magic | Passive
 
 ==|Description==
 
+Wears a white polo with suspenders, nearly identical hairstyle with Pitergo for various reasons, Slightly large pants, and a beige coat hang on their shoulders
 171cm
 
 

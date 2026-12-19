@@ -1,4 +1,4 @@
-Dragonewt,  Half-knight,  Chaotic Good
+Dragonewt, 25,  Chaotic Good
 
 
 Con | 15
@@ -7,7 +7,7 @@ Str | 20+5[LIMIT BREAK]
 Int | 15
 Wis | 14
 Wlp | 20
-Cha | 10
+Cha | 12
 
 
 |==Equipment==
@@ -15,11 +15,12 @@ Blacksteel armor, full set.
 Dragonscale shield | lower
 BlackSteel Zweihander.
 Sol Invictus Greatsword
+1st Generation Diver's Association Boosters-Legs.
 
 
 |==Inventory==
 Coins x18
-Shillings x78
+Shillings x53
 Quarter of a Shilling 
 Eve of Knights Participant confirmation bracelet.
 Night of Knights Spectator pass Bracelet

@@ -27,8 +27,11 @@ Spiked Boots
 
 
 ==|Inventory==
-Blacksteel bullets(HIGH QUALITY) 
+Coins 300x
+Blacksteel bullet (HIGH QUALITY) 
+Blacksteel bullet (PIERCING MODS)
 Spacial Realm Hat | ARTIFACT
+
 
 
 ==|Skills==

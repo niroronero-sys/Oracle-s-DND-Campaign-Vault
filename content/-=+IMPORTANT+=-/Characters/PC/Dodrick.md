@@ -14,6 +14,7 @@ Cha | 12
 
 |==Equipment==
 Silver Frost Dagger
+Staff with a Spiked Metal end.
 Stun Grenade x2
 Magic Rubber Ducky
 Giant Wizard Hat
@@ -21,7 +22,7 @@ Giant Wizard Hat
 
 |==Inventory==
 Coin x65
-Shilling x109
+Shilling x84
 Eve of Knights Spectator pass Bracelet
 Night of Knights Spectator pass Bracelet
 Basic Grimoire

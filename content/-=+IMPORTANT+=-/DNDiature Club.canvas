@@ -10,7 +10,7 @@
 		{"id":"062591c1eaa0acb2","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Sumer Mateli Cogito.md","x":1074,"y":-460,"width":400,"height":416,"color":"#000000"},
 		{"id":"eed6dbf9a05d5f59","type":"file","file":"Zimages/Pasted image 20261205102653.png","x":-88,"y":483,"width":302,"height":400},
 		{"id":"171e7de8bcccbda8","type":"file","file":"Zimages/r3.png","x":-476,"y":483,"width":276,"height":400},
-		{"id":"dc4a8cc8e1ee0959","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Gardahn Nokron.md","x":-539,"y":-459,"width":402,"height":416,"color":"1"},
+		{"id":"dc4a8cc8e1ee0959","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Gardahn Nokron █████████.md","x":-539,"y":-459,"width":402,"height":416,"color":"1"},
 		{"id":"969b02402080a561","type":"file","file":"Zimages/Pasted image 20261205104004.png","x":1074,"y":-923,"width":391,"height":391},
 		{"id":"ba0d28cbace35e85","type":"text","text":"|+ Session Recap\n\n+ The party went ahead with the plan but encountered a paladin with a grudge against Dodrick, after the fight they had completed the mission to kill two Aristocrats from Areti who were in Soleil for a diplomatic visit\n+ The party and Clown got separated in the chaos\n+ Tycho Teto sensed something flaring in his head telling him to go somewhere\n+ He lead them to a research facility within a mountain and encountered an evil ai who took over Teto's mind\n+ With the help of Ivory, the AI's control over Tycho was dispelled.","x":-1410,"y":-6332,"width":872,"height":847,"color":"6"},
 		{"id":"d27fe58a282f377d","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records6+-+.md","x":-1410,"y":-5488,"width":872,"height":847,"color":"6"},
@@ -24,12 +24,12 @@
 		{"id":"d3456b9193ae4652","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records3+-+.md","x":-1410,"y":-8841,"width":872,"height":837,"color":"6"},
 		{"id":"222dee4a05cfb2ec","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records4+-+.md","x":-1410,"y":-8004,"width":872,"height":828,"color":"6"},
 		{"id":"c33322c2d666f139","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records5+-+.md","x":-1410,"y":-7174,"width":872,"height":837,"color":"6"},
-		{"id":"afa9dc7395c92872","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records12+-+.md","x":-1410,"y":-460,"width":871,"height":870,"color":"6"},
 		{"id":"345bc2ebb2b509a3","type":"file","file":"Zimages/Pasted image 20261002205136.png","x":-2401,"y":-1755,"width":301,"height":400},
 		{"id":"0c3895706375fbc9","type":"file","file":"-=+IMPORTANT+=-/Characters/PC/Ali Sona.md","x":-2430,"y":-1283,"width":380,"height":416,"color":"#007bff"},
 		{"id":"62665320b3559772","type":"file","file":"Zimages/Pasted image 20261002203823.png","x":262,"y":-910,"width":394,"height":385},
-		{"id":"b64726a4ecbe635a","type":"file","file":"Zimages/Pasted image 20261213140930.png","x":704,"y":-932,"width":330,"height":400},
-		{"id":"bde47dbfdeace49c","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Ali Sona's Unusual Journey+-+.md","x":-2050,"y":-1284,"width":640,"height":824,"color":"#ff0000"}
+		{"id":"bde47dbfdeace49c","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Ali Sona's Unusual Journey+-+.md","x":-2050,"y":-1284,"width":640,"height":824,"color":"#ff0000"},
+		{"id":"f89408c51e7edbaa","type":"file","file":"Zimages/Pasted image 20261220000002.png","x":728,"y":-921,"width":283,"height":400},
+		{"id":"afa9dc7395c92872","type":"file","file":"-=+IMPORTANT+=-/Records/+-+Records12+-+.md","x":-1410,"y":-459,"width":871,"height":870,"color":"6"}
 	],
 	"edges":[
 		{"id":"217a3ead908997cf","fromNode":"62665320b3559772","fromSide":"bottom","toNode":"728cd7ce5a1f00a3","toSide":"top"},
@@ -38,6 +38,6 @@
 		{"id":"af2c7379ece04987","fromNode":"6c46dc0f94fb1995","fromSide":"bottom","toNode":"e41c11bfd2041c93","toSide":"top"},
 		{"id":"3e9b46b5796e4f3c","fromNode":"eed6dbf9a05d5f59","fromSide":"top","toNode":"e2b1d2bac4505d56","toSide":"bottom"},
 		{"id":"76440c74362dc120","fromNode":"969b02402080a561","fromSide":"bottom","toNode":"062591c1eaa0acb2","toSide":"top"},
-		{"id":"c5c848cddbd832f9","fromNode":"b64726a4ecbe635a","fromSide":"bottom","toNode":"380877c3c912fc44","toSide":"top"}
+		{"id":"035aca6a0b14316e","fromNode":"f89408c51e7edbaa","fromSide":"bottom","toNode":"380877c3c912fc44","toSide":"top"}
 	]
 }

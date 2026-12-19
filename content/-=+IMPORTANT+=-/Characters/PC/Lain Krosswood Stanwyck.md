@@ -18,7 +18,7 @@ Sol Invictus Greatsword
 
 
 ==|Inventory==
-Coin x195
+Coin x45
 Shilling x10
 Eve of Knights Spectator pass Bracelet
 Night of Knights Spectator pass Bracelet

@@ -16,7 +16,7 @@ Ancient Staff
 Obsidian dagger
 
 |==Inventory==
-Coin x192
+Coin x42
 Eve of Knights Spectator pass Bracelet
 Night of Knights Spectator pass Bracelet
 Old map
