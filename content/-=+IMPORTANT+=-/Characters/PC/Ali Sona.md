@@ -15,8 +15,8 @@ Steel gauntlets
 
 ==|Inventory==
 Coin x49
-Shillings x80
 Small oil painting
+Brass Pocket Compass
 
 ==|Skills==
 Pathway | PASSIVE
@@ -29,7 +29,12 @@ Ali Sona/Door was a Sequence 1 of the Door pathway, angel level; he needed to re
 
 |Abilities
 Main pathway:
-Door pathway characteristic: Minor Authority over Teleportation (limited to 50-75 meters), 
-Open any normal locked doors. Ignite objects within 3 meters, and create illusory doors (just imagine shields surrounding him, but doors can easily be broken, meant to block temporarily) ]
-
-Seer pathway characteristic: Create weapons using paper (throwing knives, bats, etc). Marauder pathway characteristic: Theft: steal a target's power for only 5 minutes (after use ali is unable to use any pathway characteristic temporarily other than Door)
+Door pathway characteristic:
+- Minor Authority over Teleportation (limited to 50-75 meters), 
+- Open any normal locked doors. 
+- Ignite objects within 3 meters, 
+- create illusory doors (just imagine shields surrounding him, but doors can easily be broken, meant to block temporarily) 
+Seer pathway characteristic: 
+- Create weapons using paper (throwing knives, bats, etc). 
+Marauder pathway characteristic:
+- Theft: steal a target's power for only 5 minutes (after use ali is unable to use any pathway characteristic temporarily other than Door)

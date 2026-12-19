@@ -648,7 +648,7 @@ The 40 waves are dispelled.
 
 KOW runs towards Gardahn.
 
-10 feet away from Gardahn, hes running towards you. He seems happy. 
+10 feet away from Gardahn, hes running towards him. KOW seems happy. 
 
 Gardahn runs towards KOW aswell. 
 

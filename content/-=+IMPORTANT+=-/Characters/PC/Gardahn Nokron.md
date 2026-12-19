@@ -7,7 +7,7 @@ Str | 20+5[LIMIT BREAK]
 Int | 15
 Wis | 14
 Wlp | 20
-Cha | 13
+Cha | 10
 
 
 |==Equipment==
