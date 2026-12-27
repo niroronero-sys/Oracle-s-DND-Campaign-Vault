@@ -41,7 +41,7 @@ Gardahn thinks about looking for a law firm
 Dodrick
 "let me go with you.'
 
-Gardahn and Dodrick walks down into the ruined entrance of the inn, some people seem to be picking up the charred wood, and other debri, must be workers.
+Gardahn and Dodrick walk down into the ruined entrance of the inn, some people seem to be picking up the charred wood and other debri, must be workers.
 
 You both see two tall knights clad in red block the exit.
 
@@ -95,7 +95,7 @@ Dodrick
 "He's probably just a normal dude."
 
 Theres someone behind a reception counter, they're waving at you both
-"Hi! How may I help you both?"
+"Hi! How may I help you two?"
 
 Dodrick
 "We're here for this guy's case thingy...What did Gardahn do again? I dont know what he did, I just know he did something."
@@ -377,7 +377,7 @@ Pitergo
 Gardahn
 "More power is more power."
 
-Pitergo
+Pitergo turns to Mr.Smith
 "Hah, yeah, whatever. Boss, you have any blacksteel bullets?"
 
 Mr.Smith
@@ -404,7 +404,7 @@ Pitergo goes outside and looks at Gardahn
 Gardahn
 "How do I use this."
 
-Gardahn Tries kicking his right leg, the right boost activated and it send him flying, he does a backflip, or what looks like one and he lands on his face.
+Gardahn Tries kicking his right leg, the right boost activated and it sends him flying, he does a backflip, or what looks like one and he lands on his face.
 "Oh my godd"
 
 Gardahn stands back up and stiffens his leg
@@ -479,7 +479,7 @@ Stanwyck
 "Fish and Chips."
 
 Dodrick
-"Gardahn have you tried these chocolates? It's a suspiciously bright colored and especially yellow packaging with a green and blue sphere characters."
+"Gardahn have you tried these chocolates? It's a suspiciously bright colored and especially yellow packaging with green and blue sphere characters."
 
 Gardahn
 "Hey, I'm not allowed to eat that."
@@ -607,7 +607,7 @@ Gardahn starts swinging his Sol Invictus to the left, expecting the 4 fabrics to
 
 KOMG gets a hold of Sol Invictus with their right hand, the fabrics stay still. 
 
-Gardahn his right leg + Booster to kick KOMG on their gut
+Gardahn uses his right leg + Booster to kick KOMG on their gut
 
 KOMG falls to the ground as they clutch their abdomen.
 
@@ -641,7 +641,7 @@ Gardahn starts to see a flash of light starting up, he blocks the flash with his
 KOMG appears behind him
 "That's the spirit."
 
-Gardahn blindly swings his Sol Invictus towards the person behind him, KOMG lifts their leg to destroy Gardahn's right booster
+Gardahn blindly swings his Sol Invictus towards the person behind him, KOMG lifts their leg, aiming to destroy Gardahn's right booster
 
 KOMG's arm gets hit by the Sol Invictus. 
 
@@ -1181,6 +1181,257 @@ All 3 of them make their way back to the inn,
 The current date is March 4, Evening. Gardahn's next match is in March 6.
 
 |- SESSION END.
-|+ SESSION PERIPHERALS. - GARDAHN
+
+|+ SESSION PERIPHERALS BEGIN
+
+The current date is March 4, Evening. Gardahn's next match is in March 6. The payment for S.E.E.R is in March 7. The Court Trial is in March 11.
+
+|+ COGITO'S PERIPHERALS BEGIN.
+
+Pitergo sits down in a cafe inside the skyscraper, sipping coffee in the evening while thinking about how he could get more evidence to fully mark Gardahn as guilty.  
+"The World's End really does have everything in it."
+
+A figure sits across Pitergo
+"You remember the expediter who hired us for the recon mission that works around the Belial region? Starts with a C."
+
+Pitergo
+"The Badlands commission?"
+
+???
+"Cassie? Clark? Cambridge? Don't think it's any of those."
+
+Pitergo
+"Whatever... wait... Cambridge sounds close."
+
+???
+"Camille? Caster? Bridger?"
+
+Pitergo
+"You're just beating around the bush are you?"
+
+???
+"No way their name's just 'Cam'. "
+
+Pitergo Coughs
+"Ahm, aheh, aheh, Oh my decibels, Yes."
+
+???
+"Yeah I can try getting into contact with him."
+
+Pitergo
+"Ahem, Why are we taking this into Camelot Court?"
+
+???
+"You haven't read District 1's Lawbook have you? District 1 regards any and all crimes that happens within the Serval Continent, the Central continent as crimes committed in District 1, all they need is a report and the suspects and the persecution. But their influence doesn't extend into the Great Forest. The laws are different in every single district..."
+
+Pitergo
+"We really lucked out didn't we?"
+
+???
+"Truly did, I'll see if I can contact Cam, for the time being, you can do your own stuff."
+
+After a day, ??? gets back to Pitergo and shares their findings.
+
++Mateli's side of things
+
+Current Date is March 5, Morning
+
+Mateli
+"I'll see you later, tergo, I'll go investigate the place with Cam."
+
+After half a day, they arrive at a road in a forest
+
+Mateli
+"I feel like there's something important near here."
+
+Cam looks outside of the carriage window and points towards a small bush, slightly bent to the right
+"Do you mean that village over there?"
+
+Mateli opens the carriage's door
+"That might be what we needed."
+
+Cam steps out after her and waves the coachman goodbye
+"So, who are we here for again?"
+
+Mateli walks into the side of the forest
+"A key witness to a murder"
+
+Cam
+"You think it's in an outskirts village?"
+
+Mateli
+"It's the first step to further incriminating Gardahn."
+
+Cam breaks a few branches as he follows Mateli
+"Red guy with wings, a friend of Dodrick's, right?"
+
+Mateli
+"I believe so."
+
+After a short while, they both arrive at a small village with large vineyards.
+
+They both look for and enter the nearest inn
+
+Innkeeper wipes a glass
+"You two are the second to come by today. Here for the dungeon near the area?"
+ 
+Mateli sits down on a chair infront of the innkeep
+"Not exactly, have you seen a dragonborn around here recently? Red scales, two horns, luscious hair, and large wings?"
+
+The innkeeper puts down the glass
+"Luscious hair... Yeah, I have... but if you're planning to get some more information, why not get yourself a drink before asking more questions?"
+
+Mateli looks at Cam sitting next to her
+"...then iced teas, two of them."
+
+Innkeeper places two glasses of iced teas on the counter
+"That lad was here a couple o' weeks ago, was with a party, a noble looking lady, a gunslinger with peculiar eyes, and a wizard with a large brimmed hat."
+
+Mateli hears footsteps coming from the entrance of the inn, Cam stays composed as he drinks a glass of iced tea.
+
+A man with a staff enters the inn, he sighs as he speaks with eyes of disinterest
+"Selph, I need some help"
+
+The man grabs the girl with green hair by the collar and slowly walks out of the inn
+"Got a new haul, need you to wash your feet and crush the grapes."
+
+Mateli watches as they get farther
+"..."
+
+Innkeeper
+"You're better off asking Andrite though, he escorted them to the necromancer they needed to kill."
+
+Mateli stands up and exits the inn
+"I presume it's that fellar with the staff"
+
+Cam follows suit but waves goodbye to the innkeep first
+"Thanks for the info."
+
+Mateli and Cam both follow Andrite.
+
+They see Andrite washing the green-haired girl's feet
+
+Mateli walks up to him
+"Hey there."
+
+Andrite keeps on washing the girl's feet
+"Need anything?"
+
+Mateli
+"Have you been with a red scaled individual? Luscious hair, and has large wings."
+
+Andrite grabs a towel and dries off the girl's feet
+"What's it to you?"
+
+Mateli
+"I'm investigating  a murder."
+
+Andrite sighs as he carries the green-haired girl
+"...alright, fine."
+
+Andrite carries the girl to a wooden lagar filled with grapes
+"I can only point you towards where it happened, if you wanted me to attend court, I'm afraid that I'm already preoccupied."
+
+Selph
+"Andrite, why is it always me on stomping duty?"
+
+Andrite crouches and inspects the wooden lagar for possible gaps
+"You know the deal, the prettiest lady always does it."
+
+Selph
+"..."
+
+Cam
+"So about this place..."
+
+Andrite
+"Right, it's around north east, head up a hill there and there should be a large tree infront of a cabin, there was a grave there the last time I checked."
+
+Mateli
+"Thanks for the info."
+
+Cam plays with his dagger, throwing it up in the air, spinning it, and catching it multiple times.
+"Weird."
+
+Cam points out a gravestone under a tree
+"Who'd build a cabin in front of a tree?"
+
+Mateli walks past the tree and sees the burial plot excavated, with the coffin being open and missing a body.
+"Maybe to hide something, but what's even weirder is the coffin missing a body."
+
+Mateli inspects the ground near it
+"Two pairs of boots, they seem classy, seeing the depth of the footprint, one pair seems to have some weight to them, while the other pair's depth is concentrated on the outward part of the shoe, this person seems to place more weight on the ball of their foot, this one must be quite the agile fellow. And judging by how far apart this one's subsequent steps are... they seem to have rather fleet footwork."
+
+Cam enters the cabin, leaving Mateli to inspect in front.
+"There seems to be scattered bones, charred and grey...five skulls in total, all male. I don't think this matches the Noble Lady you mentioned, Theres a deep hole here though."
+
+Mateli pulls out her polaroid camera and takes a photo of the footprints and the empty coffin.
+"I'll be there shortly."
+
+Cam jumps down, slowing his descent by lightly digging his boots into the wall, he safely lands down.
+"A werewolf carcass, seems to be long decomposed."
+
+Cam skips the room and goes into a long hallway, the roof being supported only by wooden beams 
+"...A troll? No, that's an ogre... Vital areas all shot precisely, it's head blown off, presumably by blunt force, the ankle seems crooked too, I can tell this was a neatly performed team execution."
+
+Cam walks pass the giant decayed body as he pinches his nose
+"This is..."
+
+Mateli appears behind Cam
+"Research papers, or what looks like them, but when inspected closely, alot of doo-wop is what's there."
+
+Mateli photographs the dead bodies along with the research papers
+"Just in case."
+
+Mateli and Cam both climb out of the cabin and go back into the village.
+
+Mateli feels a tingle in her spine
+"I guess we can assume that the missing body in the coffin is Victoria's."
+
+Cam
+"..."
+
+They both locate Andrite, they walk towards him.
+
+Cam
+"A body's missing from the coffin up there, know anything?"
+
+Andrite's eyelids fall.
+"Nothing relevant."
+
+Mateli
+"Won't you just tell us? We have to reveal the truth, we have to put a stop to the murderer."
+
+Andrite grips his own right fist and releases it as he breathes, his eyes seem much more clearer and unclouded.
+"...Alright. Like hell am I gonna let injustice pass a second time. Two people came by earlier than you two did, they seemed like they were in a rush, one of them was wearing a mask that hides one's eyes, they were tall, well spoken, and fleet footed- always dashing. The other one looked like a doctor, they carried heavy equipment, and even a large container of sorts, they called themself a 'Forensics Expert' this one trailed along the tall man like a shadow, but they also had an awfully dark aura about them. They paid the chief some coins to keep quiet about what they were doing, but like hell am I going to let it slide. After they came back from the cabin uphill, the 'Forensics Expert' was having troubles carrying their large container, and the tall man was helping them carry it into their carriage, they left around 5 hours ago."
+
+Mateli writes it all down
+"Thank you, I-"
+
+Andrite
+"I'll come with you to the court trial, as a witness. I know what happened, I know what you want to know. I'll personally testify for the wrongdoings of a murderer"
+
+Mateli grins.
+"We'd appreciate that if you did."
+
+Andrite
+"The cargo train should be coming here any second, we can hitch a ride and jump off somewhere dear Camelot."
+
+Andrite talks to the green-haired girl for a moment before waving goodbye.
+
+All 3 of them sneak into the freight train
+
+Cam
+"You've a wonderful sense of justice good sir."
+
+Andrite looks into the massive walls in the distance
+"...I may have not known or cared about who died, but what matters is that a murder happened, a crime happened, and I'll be damned to the stars if I just become a bystander that lets it all happen without helping in some way."
+
+Current date is March 5, Dusk.
+
+|- COGITO'S PERIPHERALS END.
+
+
+
 
 

@@ -19,6 +19,7 @@ Carbon-Bonesteel .338 Lapua Magnum
 Coins 80x
 Shillings 58x
 Heavy Ammunitions box
+Den LLC Polaroid Camera
 
 
 ==|Skills==

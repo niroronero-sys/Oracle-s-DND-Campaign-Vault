@@ -12,7 +12,7 @@ Cha | 19
 
 |==Equipment==
 "No Ordinary Book"
-Ancient Staff
+Ancient Staff | 89%
 Obsidian dagger
 
 |==Inventory==

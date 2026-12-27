@@ -115,5 +115,28 @@ Blood drips from Ali's nose as his eyes slowly roll back.
 
 Ali Sona drops down to the floor as he rolls over to his side, the prairie hugs him gently, on the horizon, to the north, he sees a massive volcano as he slowly loses consciousness.
 
+After a long while, Ali's eyes begin to open.
 
+The empty night sky greets him, save for the moon and the seven stars.
+
+He hears a group of people conversing with each other.
+
+Ali slowly stands up as he stretches his arms and legs, he looks behind and sees multiple people dressed in white near multiple large wagons.
+
+One of them walks up to Ali Sona.
+"Erm... Are you alright?"
+
+Ali's eyes dart around the vast prairie as he takes a deep breath.
+"Yeah, It's fine. I just got tired and went for a nap along the way."
+
+Ali sees the woman in white bring out a canteen from her robes
+
+Person in white
+"You seem rather parched, you need a drink?"
+
+Ali looks at the people behind her
+"It's no need, I'm fine, really."
+
+The woman in white stashes her canteen back in her robes
+"You should tread more carefully next time, sleeping on a prairie like this, a Black Vulture might have mistook you for "
 

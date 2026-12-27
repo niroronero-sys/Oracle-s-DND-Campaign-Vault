@@ -1,4 +1,4 @@
-Dragonewt, 25,  Chaotic Good
+Dragonborn, 25,  Chaotic Good
 
 
 Con | 15
@@ -15,7 +15,7 @@ Blacksteel armor, full set.
 Dragonscale shield | lower
 BlackSteel Zweihander.
 Sol Invictus Greatsword
-1st Generation Diver's Association Boosters-Legs.
+1st Generation Diver's Association Boosters-Legs. | Right Leg Only
 
 
 |==Inventory==
